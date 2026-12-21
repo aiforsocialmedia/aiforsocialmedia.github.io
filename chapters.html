@@ -1,0 +1,29 @@
+---
+layout: default
+title: Chapter Resources
+description: Tools and links for each chapter of AI for Social Media.
+---
+<section class="page">
+  <div class="wrap narrow">
+    <h1>Chapter resources</h1>
+    <p>The tools and links each chapter uses. Everything in the core stack has a free plan.</p>
+
+    {% for ch in site.data.chapters %}
+    <div class="chapter" id="{{ ch.id }}">
+      <p class="label">{{ ch.label }}</p>
+      <h3>{{ ch.title }}</h3>
+      {% if ch.tools %}
+        <ul>
+        {% for t in ch.tools %}<li><a href="{{ t.url }}">{{ t.name }}</a></li>{% endfor %}
+        </ul>
+      {% endif %}
+      {% if ch.page %}
+        <p><a href="{{ ch.page | relative_url }}">Open the companion page</a></p>
+      {% endif %}
+      {% unless ch.tools or ch.page %}
+        <p class="placeholder">Resources for this chapter are coming soon.</p>
+      {% endunless %}
+    </div>
+    {% endfor %}
+  </div>
+</section>

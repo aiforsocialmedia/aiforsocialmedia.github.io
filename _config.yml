@@ -1,0 +1,24 @@
+title: AI for Social Media
+tagline: Simple Workflows to Automate Your Posts, Save Hours Every Week, and Keep Your Human Voice
+author: James Fraasch
+description: >-
+  Companion site for "AI for Social Media" by James Fraasch: chapter resources,
+  the copy-paste prompt library, and the 7-day plan.
+
+# GitHub Pages serves this repo (aiforsocialmedia.github.io) at the root address.
+# If you add a custom domain later, change url and put the domain in a CNAME file.
+url: https://aiforsocialmedia.github.io
+baseurl: ""
+
+# Links to fill in when they exist (leave blank to hide the button)
+amazon_url: ""
+kit_form_url: ""
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

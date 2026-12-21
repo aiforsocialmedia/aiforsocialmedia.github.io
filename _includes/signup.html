@@ -1,0 +1,13 @@
+<section class="signup">
+  <div class="wrap signup-row">
+    <div>
+      <h2>Get new workflows and prompt updates</h2>
+      <p>Occasional emails when the prompts or tools in the book change. No hype, easy to unsubscribe.</p>
+    </div>
+    {% if site.kit_form_url != "" %}
+      <a class="btn btn-amber" href="{{ site.kit_form_url }}">Join the list</a>
+    {% else %}
+      <p class="note">Email sign-up coming soon.</p>
+    {% endif %}
+  </div>
+</section>

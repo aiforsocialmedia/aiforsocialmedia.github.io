@@ -1,0 +1,22 @@
+---
+layout: default
+title: Your 7-Day Plan
+description: The Chapter 8 plan from AI for Social Media as a day-by-day checklist.
+---
+<section class="page">
+  <div class="wrap narrow">
+    <h1>Your 7-day plan</h1>
+    <p>The plan from Chapter 8, one day at a time.</p>
+
+    {% for d in site.data.seven_day_plan %}
+      <h2>Day {{ d.day }}{% if d.title != "" %}: {{ d.title }}{% endif %}</h2>
+      {% if d.tasks.size > 0 %}
+        <ul class="checklist">
+          {% for t in d.tasks %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      {% else %}
+        <p class="placeholder">Coming soon.</p>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

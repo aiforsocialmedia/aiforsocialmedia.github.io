@@ -1,0 +1,29 @@
+---
+layout: default
+title: Prompt Library
+description: The copy-paste prompts from AI for Social Media, grouped by chapter and purpose.
+---
+<section class="page">
+  <div class="wrap narrow">
+    <h1>Prompt library</h1>
+    <p>Every prompt from the book's appendix, grouped by chapter. Copy one, paste it into your AI tool, and fill in the parts in brackets.</p>
+
+    {% assign prompts = site.data.prompts %}
+    {% if prompts.size == 0 %}
+      <p class="placeholder">The prompt library is being added. Check back soon.</p>
+    {% else %}
+      {% for ch in site.data.chapters %}
+        {% assign chp = prompts | where: "chapter", ch.id %}
+        {% if chp.size > 0 %}
+          <h2 id="{{ ch.id }}">{{ ch.label }}: {{ ch.title }}</h2>
+          {% for p in chp %}
+          <div class="prompt">
+            <h4>{{ p.title }}{% if p.purpose %} <small>· {{ p.purpose }}</small>{% endif %}</h4>
+            <pre><code>{{ p.text | escape }}</code></pre>
+          </div>
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+  </div>
+</section>

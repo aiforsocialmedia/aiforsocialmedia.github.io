@@ -1,0 +1,62 @@
+# One entry per section of the book. The chapter resources page and home page read from this list.
+# tools: links readers need for that chapter (name + url). Add more as you write them up.
+
+- id: intro
+  label: Introduction
+  title: The $0 Cross-Posting Stack
+
+- id: ch1
+  label: Chapter 1
+  title: Architecture First
+
+- id: ch2
+  label: Chapter 2
+  title: Your Specialist Squad
+
+- id: ch3
+  label: Chapter 3
+  title: Getting Your Posts Out with Buffer's Free Plan
+  tools:
+    - name: Buffer
+      url: https://buffer.com
+
+- id: ch4
+  label: Chapter 4
+  title: One Idea, Every Platform
+
+- id: ch5
+  label: Chapter 5
+  title: Replying and Engaging Without Sounding Like a Robot
+
+- id: ch6
+  label: Chapter 6
+  title: Creating Videos, Carousels, and Visuals Cheaply
+
+- id: ch7
+  label: Chapter 7
+  title: Routines and Guardrails
+
+- id: ch8
+  label: Chapter 8
+  title: Your 7-Day Plan
+  page: /seven-day-plan/
+
+- id: ch9
+  label: Chapter 9 (Optional)
+  title: Own Your Audience with Kit, GitHub Pages, and Gumroad
+  tools:
+    - name: Kit
+      url: https://kit.com
+    - name: GitHub Pages
+      url: https://pages.github.com
+    - name: Gumroad
+      url: https://gumroad.com
+
+- id: conclusion
+  label: Conclusion
+  title: Keep the Human in the Loop
+
+- id: appendix
+  label: Appendix
+  title: Complete Copy-Paste Prompt Library
+  page: /prompts/

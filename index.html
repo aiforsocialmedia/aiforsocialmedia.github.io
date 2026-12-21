@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero-row">
+    <div class="hero-text">
+      <h1><span class="ai">AI</span> for<br>Social Media</h1>
+      <p class="tagline">{{ site.tagline }}</p>
+      <p class="byline">{{ site.author }}</p>
+      <div class="btn-row">
+        {% if site.amazon_url != "" %}<a class="btn btn-amber" href="{{ site.amazon_url }}">Get the book on Amazon</a>{% endif %}
+        <a class="btn {% if site.amazon_url == '' %}btn-amber{% else %}btn-ghost{% endif %}" href="{{ '/prompts/' | relative_url }}">Open the prompt library</a>
+      </div>
+    </div>
+    <div class="hero-cover">
+      <img src="{{ '/assets/img/cover.jpg' | relative_url }}" alt="Cover of AI for Social Media by James Fraasch" width="600" height="960">
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <h2>Everything from the book, ready to use</h2>
+    <p>This site is the working companion to the book. Copy the prompts, follow the 7-day plan, and find the tools each chapter uses, all in one place and kept up to date.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Prompt library</h3>
+        <p>The copy-paste prompts from the appendix, grouped by chapter and purpose.</p>
+        <a href="{{ '/prompts/' | relative_url }}">Browse the prompts</a>
+      </div>
+      <div class="card">
+        <h3>7-day plan</h3>
+        <p>The Chapter 8 plan as a checklist you can work through one day at a time.</p>
+        <a href="{{ '/seven-day-plan/' | relative_url }}">Start the plan</a>
+      </div>
+      <div class="card">
+        <h3>Chapter resources</h3>
+        <p>Links to every tool the book mentions, chapter by chapter.</p>
+        <a href="{{ '/chapters/' | relative_url }}">See the chapters</a>
+      </div>
+    </div>
+  </div>
+</section>

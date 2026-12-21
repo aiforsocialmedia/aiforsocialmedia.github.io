@@ -1,0 +1,11 @@
+# The prompt library page reads from this file.
+# Add one entry per prompt, using a chapter id from chapters.yml:
+#
+# - chapter: ch4
+#   title: Turn one idea into five platform posts
+#   purpose: Repurposing
+#   text: |
+#     Paste the prompt here exactly as it appears in the book.
+#     Line breaks are kept.
+
+[]
