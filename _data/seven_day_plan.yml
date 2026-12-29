@@ -1,5 +1,5 @@
 # The 7-day plan page reads from this file.
-# Synced 2026-12-28 with Chapter 8 of the final manuscript.
+# Synced 2026-12-29 with Chapter 8 of the trimmed manuscript (prompt trim).
 # tasks: checklist items for that day, taken from the chapter's "Before You Move On" list
 # and the "Day N is done when" lines.
 
@@ -21,15 +21,15 @@
   title: "Your Content Vault and queue"
   tasks:
     - "Have the Director create your Content Vault folder and your queue file, using the vault prompt from Chapter 1."
-    - "Ask the Director to add the Buffer slot rule from Chapter 3, so one scheduled slot always stays open on each channel for Publish Now."
+    - "The vault prompt from Chapter 1 also saves the Buffer slot rule in your Brand Brain, so one scheduled slot always stays open on each channel for Publish Now."
     - "Done when: the vault folder and queue file exist, and the Buffer slot rule is in your Brand Brain with today's date."
 - day: 4
   title: "Your specialist squad"
   tasks:
     - "Ask the Director which jobs you do by hand, and let it recommend two or three specialists to start with, including your CCB if you plan to post visuals."
-    - "Have the Director draft each specialist's instructions: its one job, that it reads the Brand Brain before any work, what it delivers, and that it never posts, replies, or schedules anything on its own."
-    - "Connect each specialist to the Brand Brain, and turn on one-at-a-time approvals."
-    - "Done when: your starting specialists exist, each one reads the Brand Brain, and drafts come to you one at a time."
+    - "Use the setup prompt in Chapter 2, in 'What goes in a specialist's instructions.' Once you agree on the specialists, it sets each one up with its own saved instructions: its one job, that it reads the Brand Brain before any work, what it delivers, that it never posts, replies, or schedules anything on its own, and that it sends its work back to the Director. Then it shows you each set of instructions and points out anything that conflicts with the Brand Brain."
+    - "Add the three guardrails, using the guardrails prompt in Chapter 2, in 'How drafts come back to you.' They tell the Director to bring you drafts one at a time, never to post without your yes, and never to change existing Buffer schedules without asking."
+    - "Done when: your starting specialists exist, each one reads the Brand Brain, the three guardrails are in your Brand Brain, and drafts come to you one at a time."
 - day: 5
   title: "Buffer and your browser channels"
   tasks:
@@ -43,7 +43,7 @@
   tasks:
     - "Add the platform rulebook from Chapter 4 to your Brand Brain, with today's date."
     - "Add your visual and voiceover rules from Chapter 6 if you plan to post videos, carousels, or cards."
-    - "Add the three guardrails from Chapter 7: never post without your explicit yes, never change anything already scheduled in Buffer without asking, and bring drafts one at a time."
+    - "Check the three guardrails from Chapter 2: never post without your explicit yes, never change anything already scheduled in Buffer without asking, and bring drafts one at a time. If you added them on Day 4, just confirm they're in your Brand Brain."
     - "Turn on dated rule changes, so old rules get marked as superseded instead of deleted."
     - "Schedule your first two or three routines for times when you have a few minutes to review."
     - "Done when: your platform rules, guardrails, and dated-change rule are in the Brand Brain, and your first routines are scheduled."
