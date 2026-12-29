@@ -1,24 +1,60 @@
-# The 7-day plan page reads from this file. Fill in each day from Chapter 8.
-# tasks: short checklist items for that day.
+# The 7-day plan page reads from this file.
+# Synced 2026-12-28 with Chapter 8 of the final manuscript.
+# tasks: checklist items for that day, taken from the chapter's "Before You Move On" list
+# and the "Day N is done when" lines.
 
 - day: 1
-  title: ""
-  tasks: []
+  title: "Your Director and your brand email"
+  tasks:
+    - "Create your dedicated brand email. Pick one clean email address just for your brand, separate from your personal inbox. A free Gmail address works fine."
+    - "Pick your Director. In Grok Bot, create a separate bot for the Director and keep coming back to it."
+    - "Give it the Director starter prompt from Chapter 1, and answer its questions about your brand and platforms in plain words."
+    - "Done when: you have a brand email address and a Director that knows its job and knows it can't post anything without your approval."
 - day: 2
-  title: ""
-  tasks: []
+  title: "Your Brand Brain persona interview"
+  tasks:
+    - "Run the 14-question persona interview from Chapter 1. The Director asks two or three questions at a time."
+    - "Answer in your own words, even if they're rough. The Director cleans them up."
+    - "Read the Persona & Brand Brain document closely, and fix anything that doesn't sound like you."
+    - "Done when: your Brand Brain file is saved, it lists your brand email, and you've read it and fixed anything that doesn't sound like you."
 - day: 3
-  title: ""
-  tasks: []
+  title: "Your Content Vault and queue"
+  tasks:
+    - "Have the Director create your Content Vault folder and your queue file, using the vault prompt from Chapter 1."
+    - "Ask the Director to add the Buffer slot rule from Chapter 3, so one scheduled slot always stays open on each channel for Publish Now."
+    - "Done when: the vault folder and queue file exist, and the Buffer slot rule is in your Brand Brain with today's date."
 - day: 4
-  title: ""
-  tasks: []
+  title: "Your specialist squad"
+  tasks:
+    - "Ask the Director which jobs you do by hand, and let it recommend two or three specialists to start with, including your CCB if you plan to post visuals."
+    - "Have the Director draft each specialist's instructions: its one job, that it reads the Brand Brain before any work, what it delivers, and that it never posts, replies, or schedules anything on its own."
+    - "Connect each specialist to the Brand Brain, and turn on one-at-a-time approvals."
+    - "Done when: your starting specialists exist, each one reads the Brand Brain, and drafts come to you one at a time."
 - day: 5
-  title: ""
-  tasks: []
+  title: "Buffer and your browser channels"
+  tasks:
+    - "Sign up for Buffer's free plan with your brand email from Day 1."
+    - "Pick your three Buffer channels using the mobile-first 3-slot rule from Chapter 3."
+    - "List your browser channels, and ask the Director to add a list to your queue file for approved posts waiting to be posted by hand."
+    - "Save Buffer's X slots for videos and visual posts, and send text-only X posts directly to X after you approve them."
+    - "Done when: Buffer's free plan is set up with your three channels, your browser channels are listed, and the queue has a spot for posts waiting to be posted by hand."
 - day: 6
-  title: ""
-  tasks: []
+  title: "Platform rules and your first routines"
+  tasks:
+    - "Add the platform rulebook from Chapter 4 to your Brand Brain, with today's date."
+    - "Add your visual and voiceover rules from Chapter 6 if you plan to post videos, carousels, or cards."
+    - "Add the three guardrails from Chapter 7: never post without your explicit yes, never change anything already scheduled in Buffer without asking, and bring drafts one at a time."
+    - "Turn on dated rule changes, so old rules get marked as superseded instead of deleted."
+    - "Schedule your first two or three routines for times when you have a few minutes to review."
+    - "Done when: your platform rules, guardrails, and dated-change rule are in the Brand Brain, and your first routines are scheduled."
 - day: 7
-  title: ""
-  tasks: []
+  title: "Your first approved posts"
+  tasks:
+    - "Ask the Director for a few post ideas from your content pillars, or review what the Researcher brought in that morning. Pick one idea."
+    - "Send it to the Hook Lab for ranked hooks and platform captions, and pick the hook you like best."
+    - "Have the Director write native versions for each platform. If the idea fits a visual, have the CCB build it."
+    - "Review everything one at a time. Approve it, fix it, or skip it."
+    - "Send approved posts out: visuals and scheduled posts go into Buffer as slots open, text-only X posts go directly to X, and browser-channel posts go on your manual-posting list for you to post yourself."
+    - "Look at the Reply Radar's first picks, and approve or skip the reply drafts one at a time."
+    - "Done when: at least one post you approved has gone out, and you know which step took the most time."
+    - "Plan your first Week 2 review. Pick a day, and make one or two small changes based on what you find."

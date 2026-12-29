@@ -1,9 +1,10 @@
 title: AI for Social Media
-tagline: Simple Workflows to Automate Your Posts, Save Hours Every Week, and Keep Your Human Voice
+tagline: The Grok Bot Playbook for Building a Real Content System
 author: James Fraasch
 description: >-
-  Companion site for "AI for Social Media" by James Fraasch: chapter resources,
-  the copy-paste prompt library, and the 7-day plan.
+  Companion site for "AI for Social Media: The Grok Bot Playbook for Building a
+  Real Content System" by James Fraasch: chapter resources, the copy-paste
+  prompt library, and the 7-day plan.
 
 # GitHub Pages serves this repo (aiforsocialmedia.github.io) at the root address.
 # If you add a custom domain later, change url and put the domain in a CNAME file.
@@ -12,7 +13,14 @@ baseurl: ""
 
 # Links to fill in when they exist (leave blank to hide the button)
 amazon_url: ""
-kit_form_url: ""
+
+# Email signup. Signups post to this Kit form, the same way the SE Shorts
+# free checklist gate does, with the Source field set to kit_source so book
+# readers can be told apart from SE Shorts signups.
+kit_form_id: "10301420"
+kit_source: "Book"
+# Backup copy of each signup, relayed to James's inbox by FormSubmit (same alias as SE Shorts).
+formsubmit_url: "https://formsubmit.co/ajax/35e7b084d58a1f1bed90a5f7efac6581"
 
 markdown: kramdown
 permalink: pretty

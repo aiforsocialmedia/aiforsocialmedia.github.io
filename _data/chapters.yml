@@ -1,17 +1,21 @@
-# One entry per section of the book. The chapter resources page and home page read from this list.
-# tools: links readers need for that chapter (name + url). Add more as you write them up.
+# One entry per section of the book. The chapter resources page and the prompt library read from this list.
+# Titles match the final manuscript (updated 2026-12-28).
+# tools: links readers need for that chapter (name + url).
 
 - id: intro
   label: Introduction
-  title: The $0 Cross-Posting Stack
+  title: One Subscription, Everything Else Free
 
 - id: ch1
   label: Chapter 1
-  title: Architecture First
+  title: Architecture First (So Your Setup Doesn't Break)
+  tools:
+    - name: Gmail (for a free dedicated brand email)
+      url: https://mail.google.com
 
 - id: ch2
   label: Chapter 2
-  title: Your Specialist Squad
+  title: Your Specialist Squad (One Bot, One Job)
 
 - id: ch3
   label: Chapter 3
@@ -31,6 +35,13 @@
 - id: ch6
   label: Chapter 6
   title: Creating Videos, Carousels, and Visuals Cheaply
+  tools:
+    - name: CapCut (free editor, if you assemble videos yourself)
+      url: https://www.capcut.com
+    - name: Canva (free design tool for slides and graphics)
+      url: https://www.canva.com
+    - name: YouTube Studio (Remix lets you react to a Short without downloading it)
+      url: https://studio.youtube.com
 
 - id: ch7
   label: Chapter 7

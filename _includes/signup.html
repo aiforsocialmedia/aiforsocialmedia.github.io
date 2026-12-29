@@ -1,13 +1,60 @@
-<section class="signup">
+<section class="signup" id="signup">
   <div class="wrap signup-row">
     <div>
       <h2>Get new workflows and prompt updates</h2>
-      <p>Occasional emails when the prompts or tools in the book change. No hype, easy to unsubscribe.</p>
+      <p>Join the list for every prompt in the book, ready to copy and paste, plus future workflow updates and free checklists. No spam, no daily hype. Just practical updates when something in the system improves.</p>
     </div>
-    {% if site.kit_form_url != "" %}
-      <a class="btn btn-amber" href="{{ site.kit_form_url }}">Join the list</a>
-    {% else %}
+    <div class="signup-form-wrap">
+      {% if site.kit_form_id != "" %}
+      <!-- Same pattern as the SE Shorts free checklist gate: the form posts the email to Kit
+           (with a Source field) and sends a backup copy through FormSubmit. -->
+      <form id="book-signup-form" class="signup-form" action="{{ site.formsubmit_url | replace: '/ajax/', '/' }}" method="POST" novalidate>
+        <label for="book-signup-email" class="sr-only">Email</label>
+        <input id="book-signup-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required>
+        <input type="hidden" name="_subject" value="New AI for Social Media book signup">
+        <input type="hidden" name="_next" value="{{ '/?subscribed=1#signup' | absolute_url }}">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+        <button class="btn btn-amber" type="submit" id="book-signup-btn">Join the list</button>
+      </form>
+      <p class="signup-err" id="book-signup-err" role="alert"></p>
+      <p class="signup-thanks" id="book-signup-thanks" hidden>You're on the list. Thanks for joining!</p>
+      <script>
+      (function(){
+        var f = document.getElementById('book-signup-form');
+        var thanks = document.getElementById('book-signup-thanks');
+        var err = document.getElementById('book-signup-err');
+        if (/[?&]subscribed=1/.test(location.search)) { if (f) f.hidden = true; if (thanks) thanks.hidden = false; return; }
+        if (!f || !window.fetch || !window.FormData) return;
+        var KIT_URL = 'https://app.kit.com/forms/{{ site.kit_form_id }}/subscriptions';
+        var FORM_URL = '{{ site.formsubmit_url }}';
+        var SOURCE = '{{ site.kit_source }}';
+        f.addEventListener('submit', function(e){
+          e.preventDefault();
+          var email = f.email.value.trim();
+          if (f._honey && f._honey.value) return;
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Please enter a valid email address.'; f.email.focus(); return; }
+          err.textContent = '';
+          var btn = document.getElementById('book-signup-btn');
+          if (btn) { btn.disabled = true; btn.textContent = 'Joining\u2026'; }
+          var sent = [];
+          try {
+            var kf = new FormData(); kf.append('email_address', email); kf.append('fields[source]', SOURCE);
+            sent.push(fetch(KIT_URL, {method:'POST', mode:'no-cors', body:kf}).catch(function(){}));
+          } catch (x) {}
+          try {
+            sent.push(fetch(FORM_URL, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
+              body: JSON.stringify({email: email, source: SOURCE, _subject: 'New AI for Social Media book signup', _template: 'table', _captcha: 'false'})}).catch(function(){}));
+          } catch (x) {}
+          var done = function(){ f.hidden = true; f.style.display = 'none'; if (thanks) thanks.hidden = false; };
+          Promise.race([Promise.all(sent), new Promise(function(r){ setTimeout(r, 2500); })]).then(done, done);
+        });
+      })();
+      </script>
+      {% else %}
       <p class="note">Email sign-up coming soon.</p>
-    {% endif %}
+      {% endif %}
+    </div>
   </div>
 </section>
