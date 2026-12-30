@@ -8,12 +8,12 @@
   tasks:
     - "Create your dedicated brand email. Pick one clean email address just for your brand, separate from your personal inbox. A free Gmail address works fine."
     - "Pick your Director. In Grok Bot, create a separate bot for the Director and keep coming back to it."
-    - "Give it the Director starter prompt from Chapter 1, and answer its questions about your brand and platforms in plain words."
+    - "Give it the Director starter prompt from Chapter 1, and answer its questions about your brand and platforms in plain words. If you don't have a brand name yet, say \"no brand name yet.\""
     - "Done when: you have a brand email address and a Director that knows its job and knows it can't post anything without your approval."
 - day: 2
   title: "Your Brand Brain persona interview"
   tasks:
-    - "Run the 14-question persona interview from Chapter 1. The Director asks two or three questions at a time."
+    - "Run the 14-question persona interview from Chapter 1. If you already have a brand brain file, from the 15-Minute Start or an earlier try, the interview starts from it and only asks what's missing. The Director asks two or three questions at a time."
     - "Answer in your own words, even if they're rough. The Director cleans them up."
     - "Read the Persona & Brand Brain document closely, and fix anything that doesn't sound like you."
     - "Done when: your Brand Brain file is saved, it lists your brand email, and you've read it and fixed anything that doesn't sound like you."
@@ -21,8 +21,7 @@
   title: "Your Content Vault and queue"
   tasks:
     - "Have the Director create your Content Vault folder and your queue file, using the vault prompt from Chapter 1."
-    - "The vault prompt from Chapter 1 also saves the Buffer slot rule in your Brand Brain, so one scheduled slot always stays open on each channel for Publish Now."
-    - "Done when: the vault folder and queue file exist, and the Buffer slot rule is in your Brand Brain with today's date."
+    - "Done when: the vault folder and queue file exist."
 - day: 4
   title: "Your specialist squad"
   tasks:
@@ -33,11 +32,14 @@
 - day: 5
   title: "Buffer and your browser channels"
   tasks:
+    - "Use the Buffer setup prompt from Chapter 3, in 'What the free plan gives you.' This one prompt covers the whole day."
     - "Sign up for Buffer's free plan with your brand email from Day 1."
     - "Pick your three Buffer channels using the mobile-first 3-slot rule from Chapter 3."
+    - "Connect Buffer to Grok Bot, and have the Director check that it can see all three channels. If it can't connect, it tells you how you'll schedule by hand."
+    - "Save the 9-of-10 rule: the same prompt adds it to your Brand Brain, with today's date, so one scheduled slot always stays open on each channel for Publish Now."
     - "List your browser channels, and ask the Director to add a list to your queue file for approved posts waiting to be posted by hand."
     - "Save Buffer's X slots for videos and visual posts, and send text-only X posts directly to X after you approve them."
-    - "Done when: Buffer's free plan is set up with your three channels, your browser channels are listed, and the queue has a spot for posts waiting to be posted by hand."
+    - "Done when: Buffer's free plan is set up with your three channels, Buffer is connected to Grok Bot (or you know how you'll schedule by hand), the 9-of-10 rule is in your Brand Brain with today's date, your browser channels are listed, and the queue has a spot for posts waiting to be posted by hand."
 - day: 6
   title: "Platform rules and your first routines"
   tasks:
@@ -45,7 +47,7 @@
     - "Add your visual and voiceover rules from Chapter 6 if you plan to post videos, carousels, or cards."
     - "Check the three guardrails from Chapter 2: never post without your explicit yes, never change anything already scheduled in Buffer without asking, and bring drafts one at a time. If you added them on Day 4, just confirm they're in your Brand Brain."
     - "Turn on dated rule changes, so old rules get marked as superseded instead of deleted."
-    - "Schedule your first two or three routines for times when you have a few minutes to review."
+    - "Schedule your first two or three routines for times when you have a few minutes to review. If you set up the Researcher on Day 4, it already runs every weekday morning, so that run is your morning Researcher digest. Don't add a second one."
     - "Done when: your platform rules, guardrails, and dated-change rule are in the Brand Brain, and your first routines are scheduled."
 - day: 7
   title: "Your first approved posts"

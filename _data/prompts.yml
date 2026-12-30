@@ -1,23 +1,68 @@
 # The prompt library page reads from this file.
-# Rebuilt 2026-12-29 from the trimmed manuscript appendix (11-appendix-prompts.md),
-# "AI for Social Media: The Grok Bot Playbook for Building a Real Content System".
+# Rebuilt 2026-12-30 from the manuscript appendix (11-appendix-prompts.md), now ordered by the 7-day plan.
 # Each prompt is copied word for word from the book. Keep it that way: when a prompt
 # changes in the book, update it here too.
+# section/section_title group the page by day; chapter_label shows where the book explains it.
 
-- chapter: ch1
+- section: start
+  section_title: "Start here"
+  title: "15-Minute Start"
+  chapter_label: "Introduction"
+  text: |-
+    You're my Director for social media. Get me to one finished post today, and keep the setup small.
+
+    Ask me these five questions, one at a time. Tell me one or two sentences is plenty for each.
+    1. What do I do, how long have I done it, and what's one moment from it that sticks with me?
+    2. Who do I want to help, and what problem do they keep running into?
+    3. How do I want to sound, and what should I never sound like?
+    4. What's off-limits?
+    5. Do I want my first post on X or LinkedIn?
+
+    Save my answers as a short, new brand brain file, with today's date and this rule at the top: never post, reply, or schedule anything without my explicit yes.
+
+    Then search X for three posts from the past week that did well with the people I want to help. Show me the links and why each one worked. If X search is busy or you can't find three good ones, don't wait. Tell me, and work from my answers instead.
+
+    Give me three post ideas from my own experience, with at least one that builds on what you found, if you found any. Let me pick one.
+
+    Write it for my platform in my voice, using only facts I gave you. Never copy another post's wording. Show me the finished post so I can copy it and post it myself.
+
+    When I'm happy with the post, ask me three quick questions, one at a time, to turn it into a daily habit:
+    1. What will I keep posting about? Suggest two or three topics from my answers.
+    2. How often will I post? Suggest once a day.
+    3. Which platform do I start with? Suggest X, because a short text post is enough.
+
+    Save my answers in the brand brain file as my starter schedule, and show me the next seven days with one post idea for each posting day. I'll post them myself for now.
+
+    Don't set up other bots, routines, or tools yet. Finish by telling me the next step is Day 1 of the 7-day plan.
+
+- section: day1
+  section_title: "Day 1: Your Director and your brand email"
+  title: "Track Your 7-Day Rollout"
+  chapter_label: "Chapter 8"
+  text: |-
+    You're my Director for [your brand name, or say 'no brand name yet']. Help me roll out my social media system over 7 days, one piece per day, using our brand brain file. Keep a simple 7-day checklist and tell me each day what's done, what's next, and anything that's missing:
+    Day 1: Confirm my dedicated brand email is set up, and that you're set up as my Director.
+    Day 2: Run the 14-question persona interview, 2 or 3 questions at a time, and save my Persona & Brand Brain.
+    Day 3: Create our Content Vault folder and queue file.
+    Day 4: Ask me about the jobs I do by hand, recommend and set up 2 or 3 starting specialists, such as the Researcher, Reply Radar, Hook Lab, and CCB, each with its own saved instructions, make sure each reads the brand brain, point out anything in their instructions that conflicts with it, and add the three guardrails, including bringing me drafts one at a time.
+    Day 5: Help me set up Buffer's free plan with 3 channels, giving slots to mobile-first apps like Instagram and TikTok first, then my heaviest scheduled channel. Help me connect Buffer to you, or tell me how we'll schedule by hand. Add the rule to our brand brain, with today's date, to keep scheduled posts at 9 of 10 or fewer per channel, so Publish Now always works. List my browser channels and add a manual-posting list to the queue. Remember that text-only X posts go directly to X.
+    Day 6: Add our platform rules and visual rules to the brand brain with today's date, check that the three guardrails are there, turn on dated rule changes, and schedule my first 2 or 3 routines.
+    Day 7: Help me take one idea through hooks, platform versions, and review, and get my first approved posts out.
+    Ask me questions when you're not sure. Never post, reply, schedule, or publish anything without my explicit approval.
+
+- section: day1
+  section_title: "Day 1: Your Director and your brand email"
   title: "Spin Up Your Director Bot"
+  chapter_label: "Chapter 1"
   text: |-
-    You're my Director. You'll be my main point of contact for running my social media for [your brand name]. Keep our work organized around four pieces: you as the Director, a few specialist bots that each do one job, one brand brain file with my rules, and one content vault with a queue file. Before any work, follow the rules in our brand brain file. Ask me questions if you're not sure what I want, and never post, reply, schedule, or publish anything without my approval. To start, ask me what my brand is and which platforms I post on.
+    You're my Director. You'll be my main point of contact for running my social media for [your brand name, or say 'no brand name yet']. Keep our work organized around four pieces: you as the Director, a few specialist bots that each do one job, one brand brain file with my rules, and one content vault with a queue file. Before any work, follow the rules in our brand brain file. Ask me questions if you're not sure what I want, and never post, reply, schedule, or publish anything without my approval. To start, ask me what my brand is and which platforms I post on.
 
-- chapter: ch1
-  title: "Set Up Your Content Vault and Queue File (with the 9-of-10 Rule)"
-  text: |-
-    Ask me questions to set up our content vault and queue file for [your brand name], then create the folder and queue.md for me. Also add this rule to our brand brain file, with today's date: keep scheduled posts in Buffer capped at 9 of 10 per channel, so one slot always stays open for Publish Now.
-
-- chapter: ch1
+- section: day2
+  section_title: "Day 2: Your Brand Brain persona interview"
   title: "14-Question Brand Brain Persona Interview"
+  chapter_label: "Chapter 1"
   text: |-
-    Act as my brand strategist. You're going to interview me to dial in the persona for my social media brand. Ask me 14 questions, but only 2 or 3 at a time, and wait for my answers before moving on, so this feels like a real conversation and not a wall of homework. If an answer is vague, ask one short follow-up.
+    Act as my brand strategist. If we already have a brand brain file, start from it, keep any starter schedule in it, and only ask what's missing. You're going to interview me to dial in the persona for my social media brand. Ask me 14 questions, but only 2 or 3 at a time, and wait for my answers before moving on, so this feels like a real conversation and not a wall of homework. If an answer is vague, ask one short follow-up.
 
     Cover these topics across the questions:
     1. Who I am, and what real-world experience gives me credibility.
@@ -31,68 +76,143 @@
 
     When we're done, turn my answers into one clean, structured Persona & Brand Brain document with a heading for each topic, written in plain language. Also include a line for my dedicated brand email address, and ask me for it, but never ask for my password. Then show me the document and ask what I want to change. Save the final version as our brand brain file, so every specialist bot can read it before doing any work.
 
-- chapter: ch2
-  title: "Pick and Set Up Your Starting Specialists"
+- section: day3
+  section_title: "Day 3: Your Content Vault and queue"
+  title: "Set Up Your Content Vault and Queue File"
+  chapter_label: "Chapter 1"
   text: |-
-    Ask me questions about the jobs I do by hand for [your brand name], or start from this list: [list them, or say 'help me figure it out']. Recommend the two or three specialist bots I should start with, and what job each one would own. Once I agree, set up each specialist as its own bot with its own saved instructions. Each set of instructions should include its one job, that it reads our brand brain file before any work, what it should deliver, that it never posts, replies, or schedules anything on its own, and that it sends its work back to you. Then show me each specialist's instructions and point out anything that conflicts with the brand brain.
+    Ask me questions to set up our content vault and queue file for [your brand name], then create the folder and queue.md for me.
 
-- chapter: ch2
-  title: "Set Up the Researcher"
-  text: |-
-    Set up a Researcher bot for [your brand name]. It should look for trending posts and topics in and around my niche, explain why each one worked, and flag where a broader trend overlaps with my niche in an interesting way, with a suggested angle. It reads our brand brain file first and never posts anything. Have it send me a short morning list.
-
-- chapter: ch2
-  title: "Set Up the Reply Radar (Replies, Comments, and Quote-Posts)"
-  text: |-
-    Set up a Reply Radar bot for [your brand name]. Every weekday morning, it should find up to five fresh niche posts from the last two to six hours on X and LinkedIn that match my brand brain and are worth a thoughtful reply, plus any new comments on my own posts across X, Instagram, YouTube Shorts, and LinkedIn. For each post, give me the link, why it's worth replying to, and a short draft reply that responds to the specific point of the post in my voice. For each comment, show me who wrote it, which post it's on, what they said, and a short draft reply in my voice that responds to what they actually said. No generic openers like 'Love this' or 'Great list.' Skip posts that are off-topic or not worth replying to, and skip spam, insults, and bait. Flag two to three climbing posts as quote-post candidates, each with a clear standalone take, and don't pad the list if fewer qualify. It reads our brand brain file first. Bring the drafts to me one at a time for approval so I can post the ones I approve myself, and never reply or post on its own.
-
-- chapter: ch2
-  title: "Set Up the Hook Lab"
-  text: |-
-    Set up a Hook Lab bot for [your brand name]. When I give it an idea, it should come back with 10 hooks ranked strongest first, plus a caption for each platform I post on, following our platform rules in the brand brain file. It reads the brand brain file first and never posts anything.
-
-- chapter: ch2
-  title: "Set Up the Content Creation Bot (CCB)"
-  text: |-
-    Set up a Content Creation Bot (CCB) for [your brand name]. It should build the finished pieces I post, in whatever format fits my brand, such as [short-form videos, swipe carousels, quote cards, graphics, or written posts], from ideas or scripts I've approved. It follows the content and design rules in our brand brain file, checks each finished piece against those rules, and sends it back to you for my review. It never uploads or posts anything.
-
-- chapter: ch2
+- section: day4
+  section_title: "Day 4: Your specialist squad"
   title: "Add the Three Non-Negotiable Guardrails"
+  chapter_label: "Chapter 2"
   text: |-
     Add these three guardrails to our brand brain file for [your brand name], with today's date, as hard rules for you and every specialist: never post, publish, schedule, or reply to anything without my explicit yes on that specific item; never change, move, reorder, or turn off anything already scheduled in Buffer unless I approve that specific change, and if you think something should change, tell me what and why, and wait; and bring every draft to me one at a time, never in a batch, and wait for me to approve, change, or skip each one before you send the next. Before anything goes into Buffer, show me the final post or video, the caption for each platform, and the date and time it would go out, and wait for my approval on each one. If a routine or request would break one of these rules, stop and ask me first.
 
-- chapter: ch3
-  title: "Set Up Buffer's Free Plan and Pick Your Three Channels"
+- section: day4
+  section_title: "Day 4: Your specialist squad"
+  title: "Pick and Set Up Your Starting Specialists"
+  chapter_label: "Chapter 2"
   text: |-
-    Help me set up Buffer's free plan for [your brand name]. Ask me which platforms I post on, and help me pick the three channels to connect. For any platforms beyond those three, plan how I'll post them by hand through the browser.
+    Ask me questions about the jobs I do by hand for [your brand name], or start from this list: [list them, or say 'help me figure it out']. Recommend the two or three specialist bots I should start with, and what job each one would own. Once I agree, set up each specialist as its own bot with its own saved instructions. Each set of instructions should include its one job, that it reads our brand brain file before any work, what it should deliver, that it never posts, replies, or schedules anything on its own, and that it sends its work back to you. Then show me each specialist's instructions and point out anything that conflicts with the brand brain.
 
-- chapter: ch3
-  title: "Check Your Content Vault and Queue"
+- section: day4
+  section_title: "Day 4: Your specialist squad"
+  title: "Set Up the Researcher (only the ones you picked)"
+  chapter_label: "Chapter 2"
   text: |-
-    Check our content vault and queue file for [your brand name]. List what's approved and waiting, what's already scheduled in Buffer, and what you'd suggest moving into Buffer next as slots open up. Don't schedule anything until I approve.
+    Set up a Researcher bot for [your brand name]. Every weekday morning, search X for the five posts in or near my niche that took off in the past 24 hours. For each one, give me the link, who posted it, its views and likes, why it worked, and an angle I could take from my own experience. Look for posts that did much better than that account usually does, not just big accounts. If fewer than five are worth my time, send fewer. Never copy a post's wording. It reads our brand brain file first and never posts anything.
 
-- chapter: ch3
+- section: day4
+  section_title: "Day 4: Your specialist squad"
+  title: "Set Up the Reply Radar (Replies, Comments, and Quote-Posts) (only the ones you picked)"
+  chapter_label: "Chapter 2"
+  text: |-
+    Set up a Reply Radar bot for [your brand name]. Every weekday morning, it should find up to five fresh niche posts from the last two to six hours on X and LinkedIn that match my brand brain and are worth a thoughtful reply, plus any new comments on my own posts across X, Instagram, YouTube Shorts, and LinkedIn. For each post, give me the link, why it's worth replying to, and a short draft reply that responds to the specific point of the post in my voice. For each comment, show me who wrote it, which post it's on, what they said, and a short draft reply in my voice that responds to what they actually said. No generic openers like 'Love this' or 'Great list.' Skip posts that are off-topic or not worth replying to, and skip spam, insults, and bait. Flag two to three climbing posts as quote-post candidates, each with a clear standalone take, and don't pad the list if fewer qualify. It reads our brand brain file first. Bring the drafts to me one at a time for approval so I can post the ones I approve myself, and never reply or post on its own.
+
+- section: day4
+  section_title: "Day 4: Your specialist squad"
+  title: "Set Up the Hook Lab (only the ones you picked)"
+  chapter_label: "Chapter 2"
+  text: |-
+    Set up a Hook Lab bot for [your brand name]. When I give it an idea, it should come back with 10 hooks ranked strongest first, plus a caption for each platform I post on, following our platform rules in the brand brain file. It reads the brand brain file first and never posts anything.
+
+- section: day4
+  section_title: "Day 4: Your specialist squad"
+  title: "Set Up the Content Creation Bot (CCB) (only the ones you picked)"
+  chapter_label: "Chapter 2"
+  text: |-
+    Set up a Content Creation Bot (CCB) for [your brand name]. It should build the finished pieces I post, in whatever format fits my brand, such as [short-form videos, swipe carousels, quote cards, graphics, or written posts], from ideas or scripts I've approved. It follows the content and design rules in our brand brain file, checks each finished piece against those rules, and sends it back to you for my review. It never uploads or posts anything.
+
+- section: day5
+  section_title: "Day 5: Buffer and your browser channels"
+  title: "Set Up Buffer's Free Plan, Connect It, and Pick Your Three Channels"
+  chapter_label: "Chapter 3"
+  text: |-
+    Help me set up Buffer's free plan for [your brand name], one step at a time. First ask which platforms I post on and whether I already have an account on each one. Help me pick three for Buffer: apps that are hard to post to from a computer, like Instagram and TikTok, come first, then the one I schedule most. Walk me through signing up with my brand email and connecting those three, but never ask for my passwords. Then help me connect Buffer to you, and check that you can see all three channels. If you can't connect, tell me how we'll schedule by hand. Add this rule to our brand brain file, with today's date: keep scheduled posts at 9 of 10 or fewer per channel, so Publish Now always works. Add a list to our queue file for approved posts I'll post by hand on my other platforms. Don't post or schedule anything.
+
+- section: day5
+  section_title: "Day 5: Buffer and your browser channels"
   title: "Save Buffer's X Slots for Videos and Visual Posts"
+  chapter_label: "Chapter 3"
   text: |-
     Add this rule to our brand brain file for [your brand name], with today's date: save Buffer's X slots for videos and visual posts. For any text-only X post, either send it directly to X after I approve it, or ask me whether I want it to go straight to X instead of Buffer. Never post anything I haven't approved.
 
-- chapter: ch3
-  title: "Set Your Review Times"
-  text: |-
-    Ask me when during the day I'm most likely to have a few minutes to review drafts for [your brand name], and set up the specialists and routines so drafts are ready for me then.
-
-- chapter: ch4
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
   title: "Add the Full Platform Rulebook to Your Brand Brain"
+  chapter_label: "Chapter 4"
   text: |-
     Add our full platform rulebook to the brand brain file for [your brand name], with today's date. For X: 0 hashtags, no 'link in bio' or outside links in the main post, never reuse Instagram captions, write for strangers, use saveable lists or 'you' stories, end with a question. For Instagram: 3 to 5 niche hashtags and never more than 5, 'link in bio' is okay, no clickable URLs in captions. For YouTube Shorts: a short title, up to 5 hashtags, no 'link in bio,' no URLs. For LinkedIn: only post when I explicitly say so, no 'link in bio,' professional story or reflection. Show me the updated section when you're done.
 
-- chapter: ch4
-  title: "Decide Which Platforms Get Your Three Buffer Slots"
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Add Your Engagement Rules to Your Brand Brain"
+  chapter_label: "Chapter 5"
   text: |-
-    Help me decide how to use Buffer's 3 free channels for [your brand name]. Ask me which platforms I post on and which one I schedule most. Give Buffer slots to mobile-first apps that are hardest to post to from a desktop browser, like Instagram and TikTok, first, then my heaviest scheduled channel. For desktop-friendly platforms like YouTube Studio, LinkedIn, Facebook, Pinterest, Bluesky, Threads, and Mastodon, plan how I'll post by hand in the browser after I approve each post. Add a list to our queue file for approved posts waiting to be posted by hand. Don't post or schedule anything.
+    Add these engagement rules to our brand brain file for [your brand name], with today's date: only reply to posts in my niche, skip posts that don't fit, respond to the specific point with real experience, no generic openers like 'Love this' or 'Great list,' bring reply and comment drafts to me one at a time, and never post a reply, comment, or quote-post without my explicit yes.
 
-- chapter: ch4
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Pick Your Core Visual Formats"
+  chapter_label: "Chapter 6"
+  text: |-
+    Help me pick the core visual formats for [your brand name]. Ask me what kind of ideas I post, where I post them, and how much time I want to spend reviewing. Suggest one or two core formats from short vertical videos, swipe carousels, quote cards, and simple graphics, and explain why. Once I choose, add my core formats and basic visual look to our brand brain file with today's date, and tell the CCB to build only those formats unless I ask for something else.
+
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Add Your Script and Voiceover Rules"
+  chapter_label: "Chapter 6"
+  text: |-
+    Add these script and voiceover rules to our brand brain file for [your brand name], with today's date: every new visual idea goes through the Hook Lab first for 10 ranked hooks plus platform captions before the CCB builds anything; voiceovers keep a crisp, energetic pace of about 165 to 180 words per minute from start to finish; tone stays consistent from the first second to the last; no laughs, chuckles, giggles, or 'hehe' sounds; and the voiceover must say the approved script exactly. Have the CCB check every voiceover against these rules before it comes to me.
+
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Add Your Visual and Safe-Zone Rules"
+  chapter_label: "Chapter 6"
+  text: |-
+    Add these visual rules to our brand brain file for [your brand name], with today's date: use the same colors, fonts, and layout on every piece; keep text large, high contrast, and easy to read on a phone; keep all text, shapes, and any brand character clear of the bottom and bottom-right areas and away from the edges, so platform buttons and labels never cover them; keep carousel text away from slide edges and make sure the first slide reads clearly as a small thumbnail. Have the CCB check every finished piece against these rules.
+
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Set Up Local Quality Checks and Retake Caps"
+  chapter_label: "Chapter 6"
+  text: |-
+    Set up local quality checks for the CCB for [your brand name]. Before any finished video, carousel, quote card, or graphic comes to me, the CCB checks it on its own computer against our brand brain file. For videos, check voiceover pace around 165 to 180 words per minute, consistent tone from start to finish, no laughs, chuckles, or giggles, and an exact match to the approved script. For every format, check that text is large, high contrast, and readable on a phone, that nothing important sits in the bottom or bottom-right areas or near the edges, that colors, fonts, and layout match my visual look, and that spelling is correct. If something fails, fix it and check again, within the retake limits. For videos, allow up to 4 tries per middle section and up to 8 tries for the hook and the closing line. If a section hits its limit, keep the best take, finish the piece, and flag the issue to me so I can accept it or approve a few more tries. When you show me a finished piece, include a short checklist of what passed, and flag any edge cases, or anything that was close or unclear, instead of guessing. Bring finished pieces to me one at a time, and never upload, post, or schedule anything.
+
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Turn On Dated Rule Changes"
+  chapter_label: "Chapter 7"
+  text: |-
+    From now on, whenever a rule in our brand brain file for [your brand name] changes, add the new rule with today's date. Never silently delete an old rule. If a new rule replaces an old one, keep the old rule, mark it as superseded with the date, and note which new rule replaced it. Before saving, check for any rules that now contradict each other and tell me.
+
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Set Your Review Times"
+  chapter_label: "Chapter 3"
+  text: |-
+    Ask me when during the day I'm most likely to have a few minutes to review drafts for [your brand name], and set up the specialists and routines so drafts are ready for me then.
+
+- section: day6
+  section_title: "Day 6: Platform rules and your first routines"
+  title: "Set Up the Core Routine Stack"
+  chapter_label: "Chapter 7"
+  text: |-
+    Set up my core routine stack for [your brand name]. Read our brand brain file first. Ask me what days and times I'm most likely to have a few minutes to review. Then propose these scheduled routines:
+    - Morning Researcher digest on weekdays: if I set up the Researcher, it already runs every weekday morning, so use that run and don't add a second Researcher routine. If I don't have a Researcher yet, set up one weekday morning routine that searches X for the five posts in or near my niche that took off in the past 24 hours, with the link, views, likes, why each worked, and an angle from my own experience.
+    - Daily Reply Radar on weekdays: up to five fresh niche posts from the last two to six hours on X and LinkedIn, plus new comments on my own posts across X, Instagram, YouTube Shorts, and LinkedIn, with specific, human reply drafts and no generic openers.
+    - Daily Buffer queue check: what's approved and waiting, what's scheduled, and what to move into Buffer next, keeping scheduled posts at 9 of 10 or fewer per channel and skipping or flagging any dates on my holiday blackout list.
+    - Weekly platform playbooks: a short summary of what's working on each platform I post on, with any suggested rule changes.
+    - Weekly notes review: which drafts I approved or rejected this week and why, and any rules or prompts that need tightening.
+
+    Show me the proposed schedule before turning anything on. Every routine follows our guardrails: never post without my explicit yes, never change existing Buffer schedules without asking, and bring drafts to me one at a time.
+
+- section: day7
+  section_title: "Day 7: Your first approved posts"
   title: "Turn One Approved Idea Into Native Platform Drafts"
+  chapter_label: "Chapter 4"
   text: |-
     Here's an idea I approved for [your brand name]: [your idea]. Read our brand brain file first, including my voice and our platform rules. Then write a native version of this idea for each platform I post on: X, Instagram, YouTube Shorts, and LinkedIn. Follow these rules:
     - X: 0 hashtags, no 'link in bio' or outside links, written for a stranger, a saveable list or a 'you' story, ending with a question. Don't reuse the Instagram caption.
@@ -102,8 +222,10 @@
 
     Keep my voice the same across all four. If the idea works better as a swipe carousel, quote card, or short video on any platform, suggest that format. Bring me the versions one platform at a time for review, and don't post or schedule anything.
 
-- chapter: ch4
+- section: day7
+  section_title: "Day 7: Your first approved posts"
   title: "QA-Check Every Platform Version Before It Reaches You"
+  chapter_label: "Chapter 4"
   text: |-
     Before you bring me platform drafts for [your brand name], check each one against our brand brain file and tell me the results:
     1. Does each version follow that platform's rules for hashtags, links, 'link in bio,' and length?
@@ -115,28 +237,46 @@
 
     Fix anything that fails, show me what you changed, and then bring me the final versions one platform at a time. Don't post or schedule anything until I approve it.
 
-- chapter: ch5
-  title: "Add Your Engagement Rules to Your Brand Brain"
+- section: day7
+  section_title: "Day 7: Your first approved posts"
+  title: "Produce Visuals From Approved Ideas"
+  chapter_label: "Chapter 6"
   text: |-
-    Add these engagement rules to our brand brain file for [your brand name], with today's date: only reply to posts in my niche, skip posts that don't fit, respond to the specific point with real experience, no generic openers like 'Love this' or 'Great list,' bring reply and comment drafts to me one at a time, and never post a reply, comment, or quote-post without my explicit yes.
+    Here are the ideas I approved for [your brand name]: [your ideas]. Read our brand brain file first, including my core visual formats, visual look, and voiceover rules. Send each idea to the Hook Lab for 10 ranked hooks plus platform captions, and bring me the hooks one idea at a time so I can pick. Once I pick a hook, have the CCB build the piece in my core format using free, open-source tools on its own computer. For videos, keep the voiceover at about 165 to 180 words per minute, keep the tone consistent from start to finish, add no laughs or giggles, and say the approved script exactly. Keep all text, shapes, and any brand character clear of the bottom and bottom-right areas and away from the edges. Run the quality checks before showing me anything, then bring me the finished pieces one at a time for review. When I approve a piece, save it to our content vault with its script, captions, and status in the queue file. Don't upload, post, or schedule anything.
 
-- chapter: ch6
-  title: "Pick Your Core Visual Formats"
+- section: running
+  section_title: "Once you're running"
+  title: "Check Your Content Vault and Queue"
+  chapter_label: "Chapter 3"
   text: |-
-    Help me pick the core visual formats for [your brand name]. Ask me what kind of ideas I post, where I post them, and how much time I want to spend reviewing. Suggest one or two core formats from short vertical videos, swipe carousels, quote cards, and simple graphics, and explain why. Once I choose, add my core formats and basic visual look to our brand brain file with today's date, and tell the CCB to build only those formats unless I ask for something else.
+    Check our content vault and queue file for [your brand name]. List what's approved and waiting, what's already scheduled in Buffer, and what you'd suggest moving into Buffer next as slots open up. Don't schedule anything until I approve.
 
-- chapter: ch6
-  title: "Add Your Script and Voiceover Rules"
+- section: running
+  section_title: "Once you're running"
+  title: "Set Up the Post Tracker and Weekly Outlier Audit"
+  chapter_label: "Chapter 7"
   text: |-
-    Add these script and voiceover rules to our brand brain file for [your brand name], with today's date: every new visual idea goes through the Hook Lab first for 10 ranked hooks plus platform captions before the CCB builds anything; voiceovers keep a crisp, energetic pace of about 165 to 180 words per minute from start to finish; tone stays consistent from the first second to the last; no laughs, chuckles, giggles, or 'hehe' sounds; and the voiceover must say the approved script exactly. Have the CCB check every voiceover against these rules before it comes to me.
+    Set up a post tracker and a weekly outlier audit for [your brand name]. Read our brand brain file first.
 
-- chapter: ch6
-  title: "Add Your Visual and Safe-Zone Rules"
+    1. Create a simple tracking sheet (a CSV file or spreadsheet) with these columns: date, platform, format, topic, first line, views, likes, replies, and my one-variable hypothesis for that post. Log every post I publish, not counting replies.
+    2. Every Monday morning, update the numbers, then rank every post by views against my median, and show me the median and the top and bottom posts.
+    3. Flag any post that reached 2x to 3x my median views or earned real replies as an outlier. Don't wait for a viral 10x hit, especially while my account is small.
+    4. For each outlier, suggest how to repurpose it into a V2 post, a carousel, or a short video, and explain why in one or two sentences.
+    5. Suggest one test for the coming week that changes only one variable: hook style, format, or topic.
+
+    Keep the report short. Bring any drafts to me one at a time, and never post or schedule anything.
+
+- section: running
+  section_title: "Once you're running"
+  title: "Run the Weekly or Biweekly Review"
+  chapter_label: "Chapter 7"
   text: |-
-    Add these visual rules to our brand brain file for [your brand name], with today's date: use the same colors, fonts, and layout on every piece; keep text large, high contrast, and easy to read on a phone; keep all text, shapes, and any brand character clear of the bottom and bottom-right areas and away from the edges, so platform buttons and labels never cover them; keep carousel text away from slide edges and make sure the first slide reads clearly as a small thumbnail. Have the CCB check every finished piece against these rules.
+    Run my review for [your brand name] covering the last [week or two weeks]. Read our brand brain file first. Summarize what went out on each platform, which posts, videos, carousels, and replies got replies, comments, saves, or shares, and which were quiet. List the drafts I rejected or sent back and why. Point out any rules that were missed. Then suggest one or two small changes to our rules or prompts, and explain why. Don't change the brand brain file until I approve a change. When I approve one, add it with today's date, and if it replaces an old rule, keep the old rule and mark it as superseded.
 
-- chapter: ch6
+- section: running
+  section_title: "Once you're running"
   title: "Commentary Short Builder"
+  chapter_label: "Chapter 6"
   text: |-
     You are helping me build commentary Shorts for [your brand name]. A commentary Short takes one tight 20 to 30 second moment from a self-filmed video, a permissioned interview, a Creative Commons clip, or a talk and frames it through my niche with a headline, captions, my takeaway, and a source credit.
 
@@ -149,65 +289,9 @@
 
     Once I answer, check the transcript first and find one clean 20 to 30 second talking-head moment that fits my niche. Keep all headlines and captions inside the phone safe zone, away from the bottom and right edges. Include a clear credit for the speaker and the show. Save the clip and its source details (source URL, permission or license note, timestamps, speaker, and credit) in a separate clips vault with its own queue.md. Bring it to me for review, and never upload, post, or schedule anything.
 
-- chapter: ch6
-  title: "Set Up Local Quality Checks and Retake Caps"
-  text: |-
-    Set up local quality checks for the CCB for [your brand name]. Before any finished video, carousel, quote card, or graphic comes to me, the CCB checks it on its own computer against our brand brain file. For videos, check voiceover pace around 165 to 180 words per minute, consistent tone from start to finish, no laughs, chuckles, or giggles, and an exact match to the approved script. For every format, check that text is large, high contrast, and readable on a phone, that nothing important sits in the bottom or bottom-right areas or near the edges, that colors, fonts, and layout match my visual look, and that spelling is correct. If something fails, fix it and check again, within the retake limits. For videos, allow up to 4 tries per middle section and up to 8 tries for the hook and the closing line. If a section hits its limit, keep the best take, finish the piece, and flag the issue to me so I can accept it or approve a few more tries. When you show me a finished piece, include a short checklist of what passed, and flag any edge cases, or anything that was close or unclear, instead of guessing. Bring finished pieces to me one at a time, and never upload, post, or schedule anything.
-
-- chapter: ch6
-  title: "Produce Visuals From Approved Ideas"
-  text: |-
-    Here are the ideas I approved for [your brand name]: [your ideas]. Read our brand brain file first, including my core visual formats, visual look, and voiceover rules. Send each idea to the Hook Lab for 10 ranked hooks plus platform captions, and bring me the hooks one idea at a time so I can pick. Once I pick a hook, have the CCB build the piece in my core format using free, open-source tools on its own computer. For videos, keep the voiceover at about 165 to 180 words per minute, keep the tone consistent from start to finish, add no laughs or giggles, and say the approved script exactly. Keep all text, shapes, and any brand character clear of the bottom and bottom-right areas and away from the edges. Run the quality checks before showing me anything, then bring me the finished pieces one at a time for review. When I approve a piece, save it to our content vault with its script, captions, and status in the queue file. Don't upload, post, or schedule anything.
-
-- chapter: ch7
-  title: "Turn On Dated Rule Changes"
-  text: |-
-    From now on, whenever a rule in our brand brain file for [your brand name] changes, add the new rule with today's date. Never silently delete an old rule. If a new rule replaces an old one, keep the old rule, mark it as superseded with the date, and note which new rule replaced it. Before saving, check for any rules that now contradict each other and tell me.
-
-- chapter: ch7
-  title: "Set Up the Post Tracker and Weekly Outlier Audit"
-  text: |-
-    Set up a post tracker and a weekly outlier audit for [your brand name]. Read our brand brain file first.
-
-    1. Create a simple tracking sheet (a CSV file or spreadsheet) with these columns: date, platform, format, topic, first line, views, likes, replies, and my one-variable hypothesis for that post. Log every post I publish, not counting replies.
-    2. Every Monday morning, update the numbers, then rank every post by views against my median, and show me the median and the top and bottom posts.
-    3. Flag any post that reached 2x to 3x my median views or earned real replies as an outlier. Don't wait for a viral 10x hit, especially while my account is small.
-    4. For each outlier, suggest how to repurpose it into a V2 post, a carousel, or a short video, and explain why in one or two sentences.
-    5. Suggest one test for the coming week that changes only one variable: hook style, format, or topic.
-
-    Keep the report short. Bring any drafts to me one at a time, and never post or schedule anything.
-
-- chapter: ch7
-  title: "Set Up the Core Routine Stack"
-  text: |-
-    Set up my core routine stack for [your brand name]. Read our brand brain file first. Ask me what days and times I'm most likely to have a few minutes to review. Then propose these scheduled routines:
-    - Morning Researcher digest on weekdays: trends and conversations in and around my niche, where they overlap with my topics, and a few suggested angles.
-    - Daily Reply Radar on weekdays: up to five fresh niche posts from the last two to six hours on X and LinkedIn, plus new comments on my own posts across X, Instagram, YouTube Shorts, and LinkedIn, with specific, human reply drafts and no generic openers.
-    - Daily Buffer queue check: what's approved and waiting, what's scheduled, and what to move into Buffer next, keeping scheduled posts at 9 of 10 or fewer per channel and skipping or flagging any dates on my holiday blackout list.
-    - Weekly platform playbooks: a short summary of what's working on each platform I post on, with any suggested rule changes.
-    - Weekly notes review: which drafts I approved or rejected this week and why, and any rules or prompts that need tightening.
-
-    Show me the proposed schedule before turning anything on. Every routine follows our guardrails: never post without my explicit yes, never change existing Buffer schedules without asking, and bring drafts to me one at a time.
-
-- chapter: ch7
-  title: "Run the Weekly or Biweekly Review"
-  text: |-
-    Run my review for [your brand name] covering the last [week or two weeks]. Read our brand brain file first. Summarize what went out on each platform, which posts, videos, carousels, and replies got replies, comments, saves, or shares, and which were quiet. List the drafts I rejected or sent back and why. Point out any rules that were missed. Then suggest one or two small changes to our rules or prompts, and explain why. Don't change the brand brain file until I approve a change. When I approve one, add it with today's date, and if it replaces an old rule, keep the old rule and mark it as superseded.
-
-- chapter: ch8
-  title: "Track Your 7-Day Rollout"
-  text: |-
-    You're my Director for [your brand name]. Help me roll out my social media system over 7 days, one piece per day, using our brand brain file. Keep a simple 7-day checklist and tell me each day what's done, what's next, and anything that's missing:
-    Day 1: Confirm my dedicated brand email is set up, and that you're set up as my Director.
-    Day 2: Run the 14-question persona interview, 2 or 3 questions at a time, and save my Persona & Brand Brain.
-    Day 3: Create our Content Vault folder and queue file, and add the rule to our brand brain, with today's date, to keep Buffer capped at 9 of 10 scheduled posts per channel.
-    Day 4: Ask me about the jobs I do by hand, recommend and set up 2 or 3 starting specialists, such as the Researcher, Reply Radar, Hook Lab, and CCB, each with its own saved instructions, make sure each reads the brand brain, point out anything in their instructions that conflicts with it, and add the three guardrails, including bringing me drafts one at a time.
-    Day 5: Help me set up Buffer's free plan with 3 channels, giving slots to mobile-first apps like Instagram and TikTok first, then my heaviest scheduled channel. List my browser channels and add a manual-posting list to the queue. Remember that text-only X posts go directly to X.
-    Day 6: Add our platform rules and visual rules to the brand brain with today's date, check that the three guardrails are there, turn on dated rule changes, and schedule my first 2 or 3 routines.
-    Day 7: Help me take one idea through hooks, platform versions, and review, and get my first approved posts out.
-    Ask me questions when you're not sure. Never post, reply, schedule, or publish anything without my explicit approval.
-
-- chapter: ch9
+- section: optional
+  section_title: "Optional: website and email signup"
   title: "Build and Maintain Your GitHub Pages Site and Kit Landing Page"
+  chapter_label: "Chapter 9 (Optional)"
   text: |-
     Help me build a simple website and email signup for [your brand name]. Read our brand brain file first. Walk me through creating a GitHub account and a Kit account using my dedicated brand email, but never ask me for my passwords. Then build a clean, simple landing page for GitHub Pages that includes who I am, who I help, my content pillars, an optional free resource, and a place for my Kit signup form. Write all the text in my voice, using my colors and visual look, and make it easy to read on a phone. Keep the setup as simple as possible to deploy and maintain, with no paid hosting. Show me the page before anything goes live, and wait for my approval. After it's live, keep a short note of how the site is set up so you can update it later when I ask. Also suggest where to put the site link on each platform without breaking its link rules: profile bio on X, link in bio on Instagram, channel page on YouTube, and profile on LinkedIn. Don't post anything on social media.

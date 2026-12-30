@@ -1,26 +1,29 @@
 ---
 layout: default
 title: Prompt Library
-description: The copy-paste prompts from AI for Social Media, grouped by chapter and purpose.
+description: The copy-paste prompts from AI for Social Media, in the order of the 7-day plan.
 ---
 <section class="page">
   <div class="wrap narrow">
     <h1>Prompt library</h1>
-    <p>Every "Give Your Director This Prompt" box from the book, grouped by chapter and purpose, and word for word the same as the book's appendix. Copy one, paste it into Grok Bot, and fill in the parts in brackets. The plain wording works in other AI tools too.</p>
+    <p>Every "Give Your Director This Prompt" box from the book, in the order you'll use them, and word for word the same as the book's appendix. Copy one, paste it into Grok Bot, and fill in the parts in brackets. The plain wording works in other AI tools too.</p>
+    <p><strong>Start here</strong> with the 15-Minute Start. Then follow the <a href="{{ '/seven-day-plan/' | relative_url }}">7-day plan</a>, Day 1 through Day 7, instead of pasting straight down the list. Each prompt shows the chapter where the book explains it.</p>
 
     {% assign prompts = site.data.prompts %}
     {% if prompts.size == 0 %}
       <p class="placeholder">The prompt library is being added. Check back soon.</p>
     {% else %}
-      <nav class="prompt-jump" aria-label="Jump to a chapter">
-        {% for ch in site.data.chapters %}{% assign chp = prompts | where: "chapter", ch.id %}{% if chp.size > 0 %}<a href="#{{ ch.id }}">{{ ch.label }}</a>{% endif %}{% endfor %}
+      {% assign sections = "start,day1,day2,day3,day4,day5,day6,day7,running,optional" | split: "," %}
+      <nav class="prompt-jump" aria-label="Jump to a day">
+        {% for s in sections %}{% assign sp = prompts | where: "section", s %}{% if sp.size > 0 %}<a href="#{{ s }}">{{ sp[0].section_title | split: ":" | first }}</a>{% endif %}{% endfor %}
       </nav>
-      {% for ch in site.data.chapters %}
-        {% assign chp = prompts | where: "chapter", ch.id %}
-        {% if chp.size > 0 %}
-          <h2 id="{{ ch.id }}">{{ ch.label }}: {{ ch.title }}</h2>
-          {% for p in chp %}
+      {% for s in sections %}
+        {% assign sp = prompts | where: "section", s %}
+        {% if sp.size > 0 %}
+          <h2 id="{{ s }}">{{ sp[0].section_title }}</h2>
+          {% for p in sp %}
           <div class="prompt">
+            <p class="prompt-chapter">{{ p.chapter_label }}</p>
             <div class="prompt-head">
               <h4>{{ p.title }}</h4>
               <button class="copy-btn" type="button" data-copy>Copy</button>
